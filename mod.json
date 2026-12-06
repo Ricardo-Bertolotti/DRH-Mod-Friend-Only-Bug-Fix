@@ -1,10 +1,11 @@
 {
   "id": "friend_only_bug_fix",
   "name": "Friend Only Bug Fix",
-  "description": "What the mod does, in one line.",
-  "version": "0.1.0",
-  "author": "Ricardo-Bertolotti",
-  "api": "1.7",
+  "description": "Next and retry keep your map Friends Only choice instead of going public.",
+  "version": "1.0.0",
+  "author": "RB7",
+  "api": "1.6",
   "entry": "Main",
-  "uses": []
+  "uses": ["extends"],
+  "drh": "20"
 }
